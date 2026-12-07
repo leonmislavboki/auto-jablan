@@ -3,10 +3,12 @@
   Content-Type: text/csv; charset=utf-8
   Cache-Control: no-cache
   Access-Control-Allow-Origin: *
+  X-Robots-Tag: noindex
 
 /cjenik/*
   Access-Control-Allow-Origin: *
   Cache-Control: no-cache
+  X-Robots-Tag: noindex
 
 /cjenik/*.csv
   Content-Type: text/csv; charset=utf-8
